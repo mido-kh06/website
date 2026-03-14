@@ -1,0 +1,27 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\pc\Desktop\sante_5g\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\pc\Desktop\sante_5g
+plugins: flask-1.3.0
+collecting ... collected 18 items
+
+tests/test_api.py::TestHealthCheck::test_health_check PASSED             [  5%]
+tests/test_api.py::TestAuth::test_register_success PASSED                [ 11%]
+tests/test_api.py::TestAuth::test_register_missing_consent PASSED        [ 16%]
+tests/test_api.py::TestAuth::test_register_short_password PASSED         [ 22%]
+tests/test_api.py::TestAuth::test_register_invalid_email PASSED          [ 27%]
+tests/test_api.py::TestAuth::test_login_success PASSED                   [ 33%]
+tests/test_api.py::TestAuth::test_login_wrong_password PASSED            [ 38%]
+tests/test_api.py::TestAuth::test_profile_requires_auth PASSED           [ 44%]
+tests/test_api.py::TestAuth::test_privacy_policy PASSED                  [ 50%]
+tests/test_api.py::TestHealthReport::test_submit_report_success PASSED   [ 55%]
+tests/test_api.py::TestHealthReport::test_submit_report_invalid_scores PASSED [ 61%]
+tests/test_api.py::TestHealthReport::test_submit_report_no_auth PASSED   [ 66%]
+tests/test_api.py::TestHealthReport::test_get_reports_paginated PASSED   [ 72%]
+tests/test_api.py::TestExposure::test_submit_exposure_success PASSED     [ 77%]
+tests/test_api.py::TestExposure::test_submit_exposure_invalid_network PASSED [ 83%]
+tests/test_api.py::TestExposure::test_submit_exposure_no_auth PASSED     [ 88%]
+tests/test_api.py::TestExposure::test_get_exposure_records PASSED        [ 94%]
+tests/test_api.py::TestAnonymization::test_location_truncated PASSED     [100%]
+
+============================= 18 passed in 4.45s ==============================
